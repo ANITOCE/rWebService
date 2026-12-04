@@ -10,4 +10,4 @@ email_client:
   base_url: "https://api.postmarkapp.com"
   # Use the single sender email you authorised on Postmark!
   sender_email: "rwebservice@liuservers.com"
-  authorization_token: "***REMOVED***"
+  # authorization_token comes from APP_EMAIL_CLIENT__AUTHORIZATION_TOKEN

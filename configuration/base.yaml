@@ -1,15 +1,17 @@
+# Never put credentials in this file. The following keys are intentionally
+# absent and must come from the environment:
+#   APP_APPLICATION__HMAC_SECRET
+#   APP_DATABASE__PASSWORD
+#   APP_EMAIL_CLIENT__AUTHORIZATION_TOKEN
 application: 
   port: 8000
-  hmac_secret: "***REMOVED***"
 database:
   host: "127.0.0.1"
   port: 5432
   username: "sqluser"
-  password: "***REMOVED***"
   database_name: "newsletter"
 email_client:
   base_url: "https://api.postmarkapp.com"
   sender_email: "rwebservice@liuservers.com"
-  authorization_token: "***REMOVED***"
   timeout_milliseconds: 10000
 redis_uri: "redis://127.0.0.1:6379"

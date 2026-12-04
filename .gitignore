@@ -1,6 +1,11 @@
 /target
 .vscode
 .env
-config*.yaml
+.env.*
+!.env.example
+# Never commit files that hold credentials; inject them as environment variables.
+configuration/*.secret.yaml
 /scripts
 .serena
+/docs
+.github/skills/
